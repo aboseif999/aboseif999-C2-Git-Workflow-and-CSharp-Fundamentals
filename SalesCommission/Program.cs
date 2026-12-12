@@ -82,6 +82,12 @@ Console.WriteLine("              SALES REPORT");
 Console.WriteLine("==================================================");
 Console.WriteLine($"Employee Name: {employeeName}");
 Console.WriteLine($"Basic Salary: {basicSalary} EGP");
+Console.WriteLine("--------------------------------------------------");
+Console.WriteLine($"Gross Sales: {grossSales} EGP");
+Console.WriteLine($"Returned Products: {returnedProducts} EGP");
+Console.WriteLine($"Net Sales: {netSales} EGP");
+Console.WriteLine($"Monthly Target: {monthlyTarget} EGP");
+Console.WriteLine($"Target Achievement: {targetAchievement}%");
 }
 else
 {
