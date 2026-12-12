@@ -75,7 +75,7 @@ if (isValid)
         commissionDeduction = originalCommission * 50m / 100m;
     }
 
-    decimal finalCommission = originalCommission - commissionDeduction
+    decimal finalCommission = originalCommission - commissionDeduction;
     // ========== REPORT ==========
 Console.WriteLine("==================================================");
 Console.WriteLine("              SALES REPORT");
@@ -88,6 +88,12 @@ Console.WriteLine($"Returned Products: {returnedProducts} EGP");
 Console.WriteLine($"Net Sales: {netSales} EGP");
 Console.WriteLine($"Monthly Target: {monthlyTarget} EGP");
 Console.WriteLine($"Target Achievement: {targetAchievement}%");
+Console.WriteLine($"Return Rate: {returnRate}%");
+Console.WriteLine("--------------------------------------------------");
+Console.WriteLine($"Commission Rate: {commissionRate}%");
+Console.WriteLine($"Original Commission: {originalCommission} EGP");
+Console.WriteLine($"Commission Deduction: {commissionDeduction} EGP");
+Console.WriteLine($"Final Commission: {finalCommission} EGP");
 }
 else
 {
