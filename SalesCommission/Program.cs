@@ -41,6 +41,29 @@ if (isValid)
     // Rule 1: net sales = gross sales - returned products
     decimal netSales = grossSales - returnedProducts;
 
+    // Rule 2: target achievement % = net sales / monthly target * 100
+    decimal targetAchievement = netSales / monthlyTarget * 100m;
+
+    // Rule 3: commission rate by target achievement
+    decimal commissionRate;
+    if (targetAchievement < 50m)
+    {
+        commissionRate = 0m;
+    }
+    else if (targetAchievement < 100m)
+    {
+        commissionRate = 2m;
+    }
+    else if (targetAchievement < 150m)
+    {
+        commissionRate = 5m;
+    }
+    else
+    {
+        commissionRate = 8m;
+    }
+
+    decimal originalCommission = netSales * commissionRate / 100m;
     // ========== REPORT ==========
     Console.WriteLine($"Employee: {employeeName}");
     Console.WriteLine($"Net Sales: {netSales}");
