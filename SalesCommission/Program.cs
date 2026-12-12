@@ -64,6 +64,18 @@ if (isValid)
     }
 
     decimal originalCommission = netSales * commissionRate / 100m;
+
+        // Rule 4: return rate % = returned products / gross sales * 100
+    decimal returnRate = returnedProducts / grossSales * 100m;
+
+    // Rule 5: more than 10% returns halves the commission
+    decimal commissionDeduction = 0m;
+    if (returnRate > 10m)
+    {
+        commissionDeduction = originalCommission * 50m / 100m;
+    }
+
+    decimal finalCommission = originalCommission - commissionDeduction
     // ========== REPORT ==========
     Console.WriteLine($"Employee: {employeeName}");
     Console.WriteLine($"Net Sales: {netSales}");
