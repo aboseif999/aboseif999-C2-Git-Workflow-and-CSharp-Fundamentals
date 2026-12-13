@@ -89,7 +89,7 @@ if (isValid)
     decimal performanceBonus = 0m;
     if (targetAchievement >= 150m && returnRate <= 5m)
     {
-        performanceBonus = 3000m;
+        performanceBonus = 2000m;
     }
 
         // Rule 7: final compensation = basic salary + final commission + performance bonus
