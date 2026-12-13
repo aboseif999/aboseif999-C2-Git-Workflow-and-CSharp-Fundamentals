@@ -84,6 +84,16 @@ if (isValid)
     }
 
     decimal finalCommission = originalCommission - commissionDeduction;
+
+    // Rule 6: performance bonus - 2,000 EGP when achievement is at least 150% and return rate at most 5%
+    decimal performanceBonus = 0m;
+    if (targetAchievement >= 150m && returnRate <= 5m)
+    {
+        performanceBonus = 2000m;
+    }
+
+        // Rule 7: final compensation = basic salary + final commission + performance bonus
+    decimal finalCompensation = basicSalary + finalCommission + performanceBonus;
     // ========== REPORT ==========
 Console.WriteLine("==================================================");
 Console.WriteLine("              SALES REPORT");
@@ -102,6 +112,8 @@ Console.WriteLine($"Commission Rate: {commissionRate}%");
 Console.WriteLine($"Original Commission: {originalCommission} EGP");
 Console.WriteLine($"Commission Deduction: {commissionDeduction} EGP");
 Console.WriteLine($"Final Commission: {finalCommission} EGP");
+Console.WriteLine($"Performance Bonus: {performanceBonus} EGP");
+Console.WriteLine($"Final Compensation: {finalCompensation} EGP");
 }
 else
 {
