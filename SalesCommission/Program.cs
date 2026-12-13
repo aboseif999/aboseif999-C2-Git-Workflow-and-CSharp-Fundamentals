@@ -66,7 +66,15 @@ if (isValid)
     decimal originalCommission = netSales * commissionRate / 100m;
 
         // Rule 4: return rate % = returned products / gross sales * 100
-    decimal returnRate = returnedProducts / grossSales * 100m;
+       decimal returnRate;
+    if (grossSales > 0)
+    {
+        returnRate = returnedProducts / grossSales * 100m;
+    }
+    else
+    {
+        returnRate = 0m;
+    }
 
     // Rule 5: more than 10% returns halves the commission
     decimal commissionDeduction = 0m;
