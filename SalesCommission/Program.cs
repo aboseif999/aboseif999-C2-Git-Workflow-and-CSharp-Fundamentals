@@ -94,6 +94,25 @@ if (isValid)
 
         // Rule 7: final compensation = basic salary + final commission + performance bonus
     decimal finalCompensation = basicSalary + finalCommission + performanceBonus;
+
+        // Rule 8: performance status for managers
+    string performanceStatus;
+    if (targetAchievement >= 150m)
+    {
+        performanceStatus = "Outstanding";
+    }
+    else if (targetAchievement >= 100m)
+    {
+        performanceStatus = "Target Achieved";
+    }
+    else if (targetAchievement >= 50m)
+    {
+        performanceStatus = "Below Target";
+    }
+    else
+    {
+        performanceStatus = "Needs Improvement";
+    }
     // ========== REPORT ==========
 Console.WriteLine("==================================================");
 Console.WriteLine("          MONTHLY COMPENSATION REPORT");
@@ -114,6 +133,7 @@ Console.WriteLine($"Commission Deduction: {commissionDeduction} EGP");
 Console.WriteLine($"Final Commission: {finalCommission} EGP");
 Console.WriteLine($"Performance Bonus: {performanceBonus} EGP");
 Console.WriteLine($"Final Compensation: {finalCompensation} EGP");
+Console.WriteLine($"Performance Status: {performanceStatus}");
 }
 else
 {
